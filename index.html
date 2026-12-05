@@ -31,9 +31,24 @@
             <a href="#" class="nav_link login">Login</a>
             <a href="#" class="nav_link nav_link--primary">Sign Up</a>
           </div>
+          <button class="btn_menu" onclick="openMenu()">
+            <i class="fas fa-bars btn_menu--svg"></i>
+          </button>
         </div>
       </nav>
-      <div class="menu"></div>
+      <div class="menu">
+        <button class="btn_menu--close" onclick="closeMenu()">
+          <i class="fas fa-times btn_menu--svg"></i>
+        </button>
+        <div class="menu_links">
+          <a href="#about" class="menu_link" onclick="closeMenu()">About</a>
+          <a href="#blog" class="menu_link" onclick="closeMenu()">Blog</a>
+          <a href="#pricing" class="menu_link" onclick="closeMenu()">Pricing</a>
+          <a href="#contact" class="menu_link" onclick="closeMenu()">Contact Us</a>
+          <a href="#login" class="menu_link login" onclick="closeMenu()">Login</a>
+          <a href="#sign-up" class="menu_link menu_link--primary" onclick="closeMenu()">Sign Up</a>
+        </div>
+      </div>
       <header>
         <div class="container">
           <div class="row">
@@ -427,7 +442,7 @@
         </div>
       </section>
       <section id="pricing">
-        <div class="contianer">
+        <div class="container">
           <div class="row">
             <div class="section_tag">PRICING</div>
             <h2 class="section_title">
